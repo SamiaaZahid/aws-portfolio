@@ -1,5 +1,7 @@
 #  Samia Zahid — AWS Portfolio Website
 
+![License: MIT](https://img.shields.io/badge/License-MIT-1f6feb?style=flat-square)
+
 > **Live Site:** [http://16.170.236.11](http://16.170.236.11)
 
 A personal portfolio website built as part of the **Linux Fundamentals** course at the **University of Lahore** — showcasing projects, skills, certifications, and a full AWS EC2 deployment walkthrough.
